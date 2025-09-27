@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App-Using HTML,CSS,JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--1.SEARCH BUTTON-->    
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="enter your city name" spellcheck="false">
+            <button><img src="images/search.png"></button>
+            <button class="refresh"><img src="images/refresh.png"></button>
+
+        </div>
+        <div class="error">
+            <p>Invalid City name</p>
+        </div>
+        <!--2. Weather display section
+         shows current weather including icon,temp,city name &additional details like humidity and wind speed-->
+
+
+         <div class="weather">                                <!-- Container for all weather information (icon, temperature, city, details) -->
+            <img src="images/rain.png" class="weather-icon">    <!-- Weather icon image (rain, sun, cloud, etc.) -->
+            <h1 class="temp">22°C</h1>               <!-- Main temperature display -->
+            <h2 class="city">New York</h2>           <!-- City name where weather is being shown -->
+            <div class="details">                    <!-- Container for additional weather details like humidity and wind -->
+                <div class="col">                    <!-- Column for humidity information -->
+                    <img src="images/humidity.png">
+                    <div>
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>                 <!-- Label text for humidity -->
+                    </div>
+                </div>
+                <div class="col">                      <!-- Column for wind information -->
+                    <img src="images/wind.png">
+                    <div>
+                        <p class="wind">15 km/hr</p>
+                        <p>Wind Speed</p>                 <!-- Label text for wind -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+    
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>
